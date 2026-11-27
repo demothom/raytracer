@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{951a9e06-e71c-4c1e-bc02-076ce92ce48e}</ProjectGuid>
+    <RootNamespace>raytracer</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="raytracer\camera.cpp" />
+    <ClCompile Include="raytracer\d3d.cpp" />
+    <ClCompile Include="raytracer\dxdevice.cpp" />
+    <ClCompile Include="raytracer\dxrenderer.cpp" />
+    <ClCompile Include="raytracer\error.cpp" />
+    <ClCompile Include="raytracer\filereader.cpp" />
+    <ClCompile Include="raytracer\geometry\aabb.cpp" />
+    <ClCompile Include="raytracer\geometry\abstractsceneobject.cpp" />
+    <ClCompile Include="raytracer\geometry\intersection.cpp" />
+    <ClCompile Include="raytracer\geometry\plane.cpp" />
+    <ClCompile Include="raytracer\geometry\point.cpp" />
+    <ClCompile Include="raytracer\geometry\quad.cpp" />
+    <ClCompile Include="raytracer\geometry\sceneobject.cpp" />
+    <ClCompile Include="raytracer\geometry\sceneobjgroup.cpp" />
+    <ClCompile Include="raytracer\geometry\sphere.cpp" />
+    <ClCompile Include="raytracer\geometry\triangle.cpp" />
+    <ClCompile Include="raytracer\img.cpp" />
+    <ClCompile Include="raytracer\input.cpp" />
+    <ClCompile Include="raytracer\main.cpp" />
+    <ClCompile Include="raytracer\raytracing\aabbaccelerator.cpp" />
+    <ClCompile Include="raytracer\raytracing\accelerator.cpp" />
+    <ClCompile Include="raytracer\raytracing\bdptintegrator.cpp" />
+    <ClCompile Include="raytracer\raytracing\brdf.cpp" />
+    <ClCompile Include="raytracer\raytracing\bvhnode.cpp" />
+    <ClCompile Include="raytracer\raytracing\bvhobjgroupnode.cpp" />
+    <ClCompile Include="raytracer\raytracing\groupaabbaccelerator.cpp" />
+    <ClCompile Include="raytracer\raytracing\integrator.cpp" />
+    <ClCompile Include="raytracer\raytracing\irintegrator.cpp" />
+    <ClCompile Include="raytracer\raytracing\ltintegrator.cpp" />
+    <ClCompile Include="raytracer\raytracing\ltrenderer.cpp" />
+    <ClCompile Include="raytracer\raytracing\mdwardbrdf.cpp" />
+    <ClCompile Include="raytracer\raytracing\path.cpp" />
+    <ClCompile Include="raytracer\raytracing\phongbrdf.cpp" />
+    <ClCompile Include="raytracer\raytracing\ptintegrator.cpp" />
+    <ClCompile Include="raytracer\raytracing\ray.cpp" />
+    <ClCompile Include="raytracer\raytracing\renderer.cpp" />
+    <ClCompile Include="raytracer\raytracing\testbrdf.cpp" />
+    <ClCompile Include="raytracer\raytracing\wardbrdf.cpp" />
+    <ClCompile Include="raytracer\scene.cpp" />
+    <ClCompile Include="raytracer\sys.cpp" />
+    <ClCompile Include="raytracer\utility.cpp" />
+    <ClCompile Include="raytracer\window.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="raytracer\camera.h" />
+    <ClInclude Include="raytracer\d3d.h" />
+    <ClInclude Include="raytracer\dxdevice.h" />
+    <ClInclude Include="raytracer\dxerrordefs.h" />
+    <ClInclude Include="raytracer\dxrenderer.h" />
+    <ClInclude Include="raytracer\error.h" />
+    <ClInclude Include="raytracer\filereader.h" />
+    <ClInclude Include="raytracer\geometry\aabb.h" />
+    <ClInclude Include="raytracer\geometry\abstractsceneobject.h" />
+    <ClInclude Include="raytracer\geometry\hlsl.h" />
+    <ClInclude Include="raytracer\geometry\hlsl_def.h" />
+    <ClInclude Include="raytracer\geometry\intersection.h" />
+    <ClInclude Include="raytracer\geometry\plane.h" />
+    <ClInclude Include="raytracer\geometry\point.h" />
+    <ClInclude Include="raytracer\geometry\primitives.h" />
+    <ClInclude Include="raytracer\geometry\quad.h" />
+    <ClInclude Include="raytracer\geometry\sceneobject.h" />
+    <ClInclude Include="raytracer\geometry\sceneobjgroup.h" />
+    <ClInclude Include="raytracer\geometry\sphere.h" />
+    <ClInclude Include="raytracer\geometry\triangle.h" />
+    <ClInclude Include="raytracer\img.h" />
+    <ClInclude Include="raytracer\input.h" />
+    <ClInclude Include="raytracer\material.h" />
+    <ClInclude Include="raytracer\raytracing\aabbaccelerator.h" />
+    <ClInclude Include="raytracer\raytracing\accelerator.h" />
+    <ClInclude Include="raytracer\raytracing\bdptintegrator.h" />
+    <ClInclude Include="raytracer\raytracing\brdf.h" />
+    <ClInclude Include="raytracer\raytracing\bvhnode.h" />
+    <ClInclude Include="raytracer\raytracing\bvhobjgroupnode.h" />
+    <ClInclude Include="raytracer\raytracing\defraytracing.h" />
+    <ClInclude Include="raytracer\raytracing\groupaabbaccelerator.h" />
+    <ClInclude Include="raytracer\raytracing\integrator.h" />
+    <ClInclude Include="raytracer\raytracing\irintegrator.h" />
+    <ClInclude Include="raytracer\raytracing\ltintegrator.h" />
+    <ClInclude Include="raytracer\raytracing\ltrenderer.h" />
+    <ClInclude Include="raytracer\raytracing\mdwardbrdf.h" />
+    <ClInclude Include="raytracer\raytracing\path.h" />
+    <ClInclude Include="raytracer\raytracing\phongbrdf.h" />
+    <ClInclude Include="raytracer\raytracing\ptintegrator.h" />
+    <ClInclude Include="raytracer\raytracing\ray.h" />
+    <ClInclude Include="raytracer\raytracing\renderer.h" />
+    <ClInclude Include="raytracer\raytracing\testbrdf.h" />
+    <ClInclude Include="raytracer\raytracing\wardbrdf.h" />
+    <ClInclude Include="raytracer\resource.h" />
+    <ClInclude Include="raytracer\scene.h" />
+    <ClInclude Include="raytracer\sys.h" />
+    <ClInclude Include="raytracer\utility.h" />
+    <ClInclude Include="raytracer\window.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="raytracer\ClassDiagram.cd" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="raytracer\img.hlsl">
+      <FileType>Document</FileType>
+    </None>
+    <None Include="raytracer\rw.hlsl">
+      <FileType>Document</FileType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="raytracer\Resource.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

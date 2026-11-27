@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\geometry">
+      <UniqueIdentifier>{6f26b3fe-8be7-422d-9069-1f3c580b7297}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\geometry">
+      <UniqueIdentifier>{0e3489ae-55ba-45f8-aefb-99cd5c4ec941}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\raytracing">
+      <UniqueIdentifier>{3c98fcec-bf99-4739-904d-a3ce94908b34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\raytracing">
+      <UniqueIdentifier>{2a395b81-2383-441c-9aa4-d13a1a0180a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\shaders">
+      <UniqueIdentifier>{eb6bdadb-7b04-43e2-94dc-7877ddd1f7d9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="raytracer\camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\d3d.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\dxdevice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\dxrenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\error.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\filereader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\img.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\input.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\scene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\sys.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\utility.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\window.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\aabb.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\abstractsceneobject.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\intersection.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\plane.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\point.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\quad.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\sceneobject.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\sceneobjgroup.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\sphere.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\geometry\triangle.cpp">
+      <Filter>Source Files\geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\phongbrdf.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\ptintegrator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\ray.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\renderer.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\testbrdf.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\wardbrdf.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\aabbaccelerator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\accelerator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\bdptintegrator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\brdf.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\bvhnode.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\bvhobjgroupnode.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\groupaabbaccelerator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\integrator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\irintegrator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\ltintegrator.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\ltrenderer.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\mdwardbrdf.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="raytracer\raytracing\path.cpp">
+      <Filter>Source Files\raytracing</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="raytracer\camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\d3d.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\dxdevice.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\dxerrordefs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\dxrenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\error.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\filereader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\img.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\input.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\material.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\scene.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\sys.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\utility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\window.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\plane.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\point.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\primitives.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\quad.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\sceneobject.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\sceneobjgroup.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\sphere.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\triangle.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\aabb.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\abstractsceneobject.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\hlsl.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\hlsl_def.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\geometry\intersection.h">
+      <Filter>Header Files\geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\aabbaccelerator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\accelerator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\bdptintegrator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\brdf.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\bvhnode.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\bvhobjgroupnode.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\defraytracing.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\groupaabbaccelerator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\integrator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\irintegrator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\ltintegrator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\ltrenderer.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\mdwardbrdf.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\path.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\phongbrdf.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\ptintegrator.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\ray.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\renderer.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\testbrdf.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="raytracer\raytracing\wardbrdf.h">
+      <Filter>Header Files\raytracing</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="raytracer\ClassDiagram.cd" />
+    <None Include="raytracer\img.hlsl">
+      <Filter>Source Files\shaders</Filter>
+    </None>
+    <None Include="raytracer\rw.hlsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="raytracer\Resource.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
